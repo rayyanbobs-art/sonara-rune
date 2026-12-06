@@ -1,0 +1,38 @@
+[package]
+name = "sonara-rune"
+version = "5.0.0"
+edition = "2024"
+description = "Native 120Hz GPU-rendered Rust music player powered by Rune, CPAL/WASAPI, Symphonia, and optional xAI Grok Smart Radio"
+authors = ["rayyanbobs-art"]
+license = "MIT"
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca", default-features = true, features = ["tooling", "native-file-dialog"] }
+rune-kit = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca", default-features = false }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls-webpki-roots", "blocking"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+
+cpal = "0.15"
+symphonia = { version = "0.5", features = ["all"] }
+rustfft = "6"
+lofty = "0.22"
+notify = "7"
+
+sha2 = "0.10"
+md5 = "0.7"
+base64 = "0.22"
+rand = "0.9"
+urlencoding = "2"
+
+[patch.crates-io]
+wgpu-hal = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }
+naga = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }
+winit = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }
+parley_engine = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }
+accesskit_windows = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }
+accesskit_atspi_common = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }
+accesskit_macos = { git = "https://github.com/anomalyco/rune.git", rev = "f93467ec2b85322bff24caf0b2c71321538c8eca" }

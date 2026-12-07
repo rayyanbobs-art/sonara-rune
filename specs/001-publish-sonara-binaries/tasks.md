@@ -14,6 +14,6 @@
 
 ## Phase 3: Documentation, Git Push & GitHub Release Publication
 - [x] T007 Update `D:\software\myst\sonara-rune\README.md` with clean `## Downloads` table (strictly naming `Sonara Native`).
-- [ ] T008 Stage and commit `.specify/`, `specs/`, and `README.md` to `main` and push `origin main`.
-- [ ] T009 Create GitHub Release `v5.0.0` on `rayyanbobs-art/sonara-rune` uploading `SonaraRune.exe`, `Sonara-Native-v4.0.3.apk`, and `Sonara-Stream-v0.6.7-Android.apk`.
-- [ ] T010 Verify published release assets via `gh api` against local sizes and checksums.
+- [x] T008 Stage and commit `.specify/`, `specs/`, and `README.md` to `main` and push `origin main`.
+- [x] T009 Create GitHub Release `v5.0.0` on `rayyanbobs-art/sonara-rune` uploading `SonaraRune.exe`, `Sonara-Native-v4.0.3.apk`, and `Sonara-Stream-v0.6.7-Android.apk`.
+- [x] T010 Verify published release assets via `gh api` against local sizes and checksums.

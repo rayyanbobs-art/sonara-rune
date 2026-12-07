@@ -17,6 +17,16 @@ Native 120Hz GPU-rendered desktop music player and audio workstation written in 
   <img src="docs/screenshots/equalizer.png" width="32%" alt="10-Band Parametric Equalizer" />
 </p>
 
+## Downloads
+
+Pre-built binaries are published on the [GitHub Releases](https://github.com/rayyanbobs-art/sonara-rune/releases/tag/v5.0.0) page:
+
+| Platform | Variant | Artifact |
+| :--- | :--- | :--- |
+| Windows x64 | Desktop Workstation (Rust + Rune GPU + Grok Radio) | [`SonaraRune.exe`](https://github.com/rayyanbobs-art/sonara-rune/releases/download/v5.0.0/SonaraRune.exe) |
+| Android | Sonara Native (`v4.0.3`, `com.sonara.stream`) | [`Sonara-Native-v4.0.3.apk`](https://github.com/rayyanbobs-art/sonara-rune/releases/download/v5.0.0/Sonara-Native-v4.0.3.apk) |
+| Android | Sonara Stream (`v0.6.7`, `com.sonara.stream`) | [`Sonara-Stream-v0.6.7-Android.apk`](https://github.com/rayyanbobs-art/sonara-rune/releases/download/v5.0.0/Sonara-Stream-v0.6.7-Android.apk) |
+
 ## Build & Run
 
 Requires the Rust toolchain (`cargo`) and `yt-dlp` on `PATH` (or via `SONARA_BIN_DIR`) for online stream resolution.
